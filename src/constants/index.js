@@ -72,7 +72,7 @@ export const projects = [
       },
     ],
     image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1000",
-    source_code_link: "https://github.com/Ashwani-Prajapati-844864",
+    source_code_link: "https://github.com/Ashwani-Prajapati",
   },
   {
     name: "Cyberpunk E-commerce",
@@ -93,6 +93,6 @@ export const projects = [
       },
     ],
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1000",
-    source_code_link: "https://github.com/Ashwani-Prajapati-844864",
+    source_code_link: "https://github.com/Ashwani-Prajapati",
   },
 ];

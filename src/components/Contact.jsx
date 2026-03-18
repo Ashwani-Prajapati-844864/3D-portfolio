@@ -169,7 +169,7 @@ const Contact = () => {
                 <Linkedin className="text-white w-8 h-8" />
               </a>
               <a
-                href="https://github.com/Ashwani-Prajapati-844864"
+                href="https://github.com/Ashwani-Prajapati"
                 target="_blank"
                 rel="noreferrer"
                 className="w-16 h-16 rounded-full glassmorphism flex justify-center items-center hover:shadow-neon-red hover:border-red-accent border border-white/10 transition-all duration-300"
