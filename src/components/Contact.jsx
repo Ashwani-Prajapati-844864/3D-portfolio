@@ -29,7 +29,7 @@ const Contact = () => {
     emailjs
       .send(
         "service_8zkdw4k",
-        "id43m3n",
+        "template_t5fqn74",
         {
           from_name: form.name,
           to_name: "Ashwani Prajapati",
