@@ -34,10 +34,12 @@ const Contact = () => {
           from_name: form.name,
           to_name: "Ashwani Prajapati",
           from_email: form.email,
-          to_email: "ashwani844866@gmail.com",
+          to_email: "ashwani844864@gmail.com",
           message: form.message,
         },
-        "j9-ulVS5le9EWG1cK"
+        {
+          publicKey: "qeAkPtvdvVTT6oLez",
+        }
       )
       .then(
         () => {
