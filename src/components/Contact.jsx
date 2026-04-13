@@ -2,6 +2,7 @@ import React, { useRef, useState } from "react";
 import { motion } from "framer-motion";
 import emailjs from "@emailjs/browser";
 import { Send, Github, Linkedin, MessageCircle, Send as Telegram } from "lucide-react";
+import { socialLinks } from "../constants";
 
 const Contact = () => {
   const formRef = useRef();
@@ -13,6 +14,7 @@ const Contact = () => {
 
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
+  const [errorMsg, setErrorMsg] = useState("");
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -24,7 +26,16 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(form.email)) {
+      setErrorMsg("Please enter a valid email address.");
+      setTimeout(() => setErrorMsg(""), 5000);
+      return;
+    }
+
     setLoading(true);
+    setErrorMsg("");
 
     emailjs
       .send(
@@ -58,7 +69,8 @@ const Contact = () => {
         (error) => {
           setLoading(false);
           console.error(error);
-          alert("Ahh, something went wrong. Please try again.");
+          setErrorMsg("Ahh, something went wrong. Please try again.");
+          setTimeout(() => setErrorMsg(""), 5000);
         }
       );
   };
@@ -135,6 +147,16 @@ const Contact = () => {
               Thank you! I will get back to you as soon as possible.
             </motion.div>
           )}
+
+          {errorMsg && (
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="mt-4 p-4 bg-red-500/20 border border-red-500 rounded-lg text-red-500 font-bold text-center"
+            >
+              {errorMsg}
+            </motion.div>
+          )}
         </motion.div>
 
         <motion.div
@@ -143,46 +165,32 @@ const Contact = () => {
           transition={{ duration: 0.5 }}
           className='xl:flex-1 xl:h-auto md:h-[550px] h-[350px] flex flex-col justify-center items-center gap-10'
         >
-          <div className="flex flex-col gap-6 items-center">
+          <div className="flex flex-col gap-6 items-center w-full">
             <h4 className="text-white text-[24px] font-bold">Connect with me</h4>
-            <div className="flex gap-6">
-              <a
-                href="https://t.me/Ashwani_Prajapati_844864"
-                target="_blank"
-                rel="noreferrer"
-                className="w-16 h-16 rounded-full glassmorphism flex justify-center items-center hover:shadow-neon hover:border-neon-blue border border-white/10 transition-all duration-300"
-              >
-                <Telegram className="text-white w-8 h-8" />
-              </a>
-              <a
-                href="https://wa.me/918448641840?text=Hello%20Ashwani%20I%20want%20to%20connect%20with%20you"
-                target="_blank"
-                rel="noreferrer"
-                className="w-16 h-16 rounded-full glassmorphism flex justify-center items-center hover:shadow-neon hover:border-neon-blue border border-white/10 transition-all duration-300"
-              >
-                <MessageCircle className="text-white w-8 h-8" />
-              </a>
-              <a
-                href="https://www.linkedin.com/in/ashwani-prajapati-/"
-                target="_blank"
-                rel="noreferrer"
-                className="w-16 h-16 rounded-full glassmorphism flex justify-center items-center hover:shadow-neon hover:border-neon-blue border border-white/10 transition-all duration-300"
-              >
-                <Linkedin className="text-white w-8 h-8" />
-              </a>
-              <a
-                href="https://github.com/Ashwani-Prajapati"
-                target="_blank"
-                rel="noreferrer"
-                className="w-16 h-16 rounded-full glassmorphism flex justify-center items-center hover:shadow-neon-red hover:border-red-accent border border-white/10 transition-all duration-300"
-              >
-                <Github className="text-white w-8 h-8" />
-              </a>
+            <div className="flex gap-4 sm:gap-6 flex-wrap justify-center">
+              {socialLinks.map((link) => {
+                let Icon = Telegram;
+                if (link.name === "WhatsApp") Icon = MessageCircle;
+                if (link.name === "LinkedIn") Icon = Linkedin;
+                if (link.name === "GitHub") Icon = Github;
+                
+                return (
+                  <a
+                    key={link.name}
+                    href={link.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className={`w-16 h-16 rounded-full glassmorphism flex justify-center items-center hover:shadow-neon ${link.name === 'GitHub' ? 'hover:border-red-accent hover:shadow-neon-red' : 'hover:border-neon-blue'} border border-white/10 transition-all duration-300`}
+                  >
+                    <Icon className="text-white w-8 h-8" />
+                  </a>
+                );
+              })}
             </div>
           </div>
 
-          <div className="w-full h-[300px] neon-border glassmorphism rounded-2xl flex items-center justify-center p-10 text-center">
-            <p className="text-secondary text-[18px]">
+          <div className="w-full sm:h-[300px] h-auto md:min-h-fit min-h-[200px] neon-border glassmorphism rounded-2xl flex items-center justify-center sm:p-10 p-6 text-center">
+            <p className="text-secondary sm:text-[18px] text-[15px]">
               "The best way to predict the future is to create it." <br />
               <span className="text-neon-blue mt-4 block">- Ashwani Prajapati</span>
             </p>

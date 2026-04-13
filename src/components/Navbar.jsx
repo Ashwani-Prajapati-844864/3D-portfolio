@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
 import { navLinks } from "../constants";
 import { Menu, X } from "lucide-react";
 
@@ -30,10 +29,11 @@ const Navbar = () => {
       }`}
     >
       <div className='w-full flex justify-between items-center max-w-7xl mx-auto'>
-        <Link
-          to='/'
+        <a
+          href='/'
           className='flex items-center gap-2'
-          onClick={() => {
+          onClick={(e) => {
+            e.preventDefault();
             setActive("");
             window.scrollTo(0, 0);
           }}
@@ -45,7 +45,7 @@ const Navbar = () => {
             Ashwani &nbsp;
             <span className='sm:block hidden text-neon-blue'>| Prajapati</span>
           </p>
-        </Link>
+        </a>
 
         <ul className='list-none hidden sm:flex flex-row gap-10'>
           {navLinks.map((nav) => (

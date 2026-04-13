@@ -93,6 +93,26 @@ export const projects = [
       },
     ],
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1000",
-    source_code_link: "https://github.com/Ashwani-Prajapati",
+  },
+];
+
+export const aboutText = "I'm a skilled software developer with experience in JavaScript, and expertise in frameworks like React, and Three.js. I'm a quick learner and collaborate closely with clients to create efficient, scalable, and user-friendly solutions that solve real-world problems. Let's work together to bring your ideas to life!";
+
+export const socialLinks = [
+  {
+    name: "Telegram",
+    url: "https://t.me/Ashwani_Prajapati_844864",
+  },
+  {
+    name: "WhatsApp",
+    url: "https://wa.me/918448641840?text=Hello%20Ashwani%20I%20want%20to%20connect%20with%20you",
+  },
+  {
+    name: "LinkedIn",
+    url: "https://www.linkedin.com/in/ashwani-prajapati-/",
+  },
+  {
+    name: "GitHub",
+    url: "https://github.com/Ashwani-Prajapati",
   },
 ];

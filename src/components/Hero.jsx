@@ -11,12 +11,21 @@ const Hero = () => {
       <div
         className={`absolute inset-0 top-[120px] max-w-7xl mx-auto sm:px-16 px-6 flex flex-row items-start gap-5`}
       >
-        <div className='flex flex-col justify-center items-center mt-5'>
+        <motion.div 
+          initial={{ opacity: 0, scale: 0 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8 }}
+          className='flex flex-col justify-center items-center mt-5'
+        >
           <div className='w-5 h-5 rounded-full bg-neon-blue shadow-neon' />
           <div className='w-1 sm:h-80 h-40 blue-gradient' />
-        </div>
+        </motion.div>
 
-        <div>
+        <motion.div
+           initial={{ opacity: 0, x: -100 }}
+           animate={{ opacity: 1, x: 0 }}
+           transition={{ duration: 1, delay: 0.2 }}
+        >
           <h1 className="text-white lg:text-[80px] sm:text-[60px] xs:text-[50px] text-[40px] lg:leading-[98px] mt-2 font-black">
             Hi, I'm <span className='text-neon-blue'>Ashwani</span>
           </h1>
@@ -24,10 +33,10 @@ const Hero = () => {
             I develop <span className="red-accent-text">3D visuals</span>, user <br className='sm:block hidden' />
             interfaces and web applications.
           </p>
-        </div>
+        </motion.div>
       </div>
 
-      <div className="absolute inset-y-0 right-0 w-full lg:w-1/2 h-full z-[-1]">
+      <div className="absolute lg:inset-y-0 lg:right-0 bottom-0 w-full lg:w-1/2 lg:h-full h-[60%] z-[-1]">
         <Canvas>
           <Suspense fallback={<Loader />}>
             <PerspectiveCamera makeDefault position={[0, 0, 5]} fov={50} />

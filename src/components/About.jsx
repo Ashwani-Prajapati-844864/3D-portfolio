@@ -1,5 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
+import { aboutText } from "../constants";
 import web from "../assets/web.png";
 import mobile from "../assets/mobile.png";
 import backend from "../assets/backend.png";
@@ -22,11 +23,7 @@ const About = () => {
         transition={{ duration: 0.5, delay: 0.2 }}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px] mx-auto text-center'
       >
-        I'm a skilled software developer with experience in JavaScript, and
-        expertise in frameworks like React, and Three.js. I'm a quick learner and
-        collaborate closely with clients to create efficient, scalable, and
-        user-friendly solutions that solve real-world problems. Let's work
-        together to bring your ideas to life!
+        {aboutText}
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10 justify-center'>
