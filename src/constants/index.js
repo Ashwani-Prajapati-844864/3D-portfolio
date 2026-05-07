@@ -94,6 +94,141 @@ export const projects = [
     ],
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1000",
   },
+  {
+    name: "3D Portfolio",
+    description:
+      "A modern 3D portfolio website built with React and Three.js, featuring interactive animations and sleek design.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "threejs",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1000",
+    source_code_link: "https://3-d-portfolio-nine-wine.vercel.app/",
+  },
+  {
+    name: "Siddho Mal Group",
+    description:
+      "A corporate website for Siddho Mal Group, a diversified business conglomerate with a legacy of excellence across industries.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=1000",
+    source_code_link: "https://animated-demo-seven.vercel.app/",
+  },
+  {
+    name: "Ashwani Portfolio",
+    description:
+      "A personal portfolio website showcasing development skills and projects.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1000",
+    source_code_link: "https://ashwani-844864-portfolio.vercel.app/",
+  },
+  {
+    name: "India Republic Day",
+    description:
+      "An interactive project celebrating India's Republic Day with modern web technologies.",
+    tags: [
+      {
+        name: "javascript",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "html",
+        color: "green-text-gradient",
+      },
+      {
+        name: "css",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&q=80&w=1000",
+    source_code_link: "https://india-republic-day.vercel.app/",
+  },
+  {
+    name: "Rapid Fire Quiz",
+    description:
+      "An engaging quiz application with 10 multiple-choice questions to test general knowledge.",
+    tags: [
+      {
+        name: "javascript",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "html",
+        color: "green-text-gradient",
+      },
+      {
+        name: "css",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "https://images.unsplash.com/photo-1606092195730-5d7b9af1efc5?auto=format&fit=crop&q=80&w=1000",
+    source_code_link: "https://rapid-fire-quiz.vercel.app/",
+  },
+  {
+    name: "Student Scholar Bot",
+    description:
+      "A comprehensive digital platform for Janta Inter College featuring AI chatbot, attendance system, and student management tools.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "ai",
+        color: "green-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=1000",
+    source_code_link: "https://student-scholar-bot.lovable.app/",
+  },
+  {
+    name: "Aman Kumar Prajapati",
+    description:
+      "A personal portfolio and showcase site for Aman Kumar Prajapati.",
+    tags: [
+      {
+        name: "react",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "tailwind",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=1000",
+    source_code_link: "https://amankumarprajapati.lovable.app/",
+  },
 ];
 
 export const aboutText = "I'm a skilled software developer with experience in JavaScript, and expertise in frameworks like React, and Three.js. I'm a quick learner and collaborate closely with clients to create efficient, scalable, and user-friendly solutions that solve real-world problems. Let's work together to bring your ideas to life!";
