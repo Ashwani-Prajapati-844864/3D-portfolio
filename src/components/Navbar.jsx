@@ -24,8 +24,8 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`sm:px-16 px-6 w-full flex items-center py-5 fixed top-0 z-20 ${
-        scrolled ? "bg-primary/80 backdrop-blur-md border-b border-white/10" : "bg-transparent"
+      className={`sm:px-16 px-6 w-full flex items-center py-5 fixed top-0 z-50 transition-all duration-300 ${
+        scrolled ? "bg-primary/90 backdrop-blur-md border-b border-white/10 shadow-lg shadow-black/20" : "bg-transparent"
       }`}
     >
       <div className='w-full flex justify-between items-center max-w-7xl mx-auto'>

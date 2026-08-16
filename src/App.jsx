@@ -5,8 +5,8 @@ import StarsCanvas from "./components/canvas/Stars";
 const App = () => {
   return (
     <div className='relative z-0 bg-primary'>
+      <Navbar />
       <div className='bg-hero-pattern bg-cover bg-no-repeat bg-center relative z-0'>
-        <Navbar />
         <Hero />
         <StarsCanvas />
       </div>
